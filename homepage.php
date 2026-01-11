@@ -129,9 +129,12 @@ $username = $_SESSION['username'] ?? 'Guest';
             <button class="px-6 py-2 border border-gray-300 text-gray-700 rounded-full font-medium hover:border-blue-600 hover:text-blue-600 transition" onclick="filterDestinations('cultural')">
                 <i class="fas fa-gopuram mr-2"></i> Cultural
             </button>
+<<<<<<< HEAD
             <button class="px-6 py-2 border border-gray-300 text-gray-700 rounded-full font-medium hover:border-blue-600 hover:text-blue-600 transition" onclick="filterDestinations('culinary')">
                 <i class="fas fa-gopuram mr-2"></i> culinary
             </button>
+=======
+>>>>>>> 0b58ca7fd8d5d0e05d650d5951b3f5d946c0c754
         </div>
 
         <!-- Destinations Grid -->
@@ -144,6 +147,7 @@ $username = $_SESSION['username'] ?? 'Guest';
                 ['id' => 4, 'name' => 'Pelabuhan Ratu Beach', 'location' => 'Palabuhanratu, Sukabumi', 'duration' => '4 Hours', 'rating' => 4.6, 'category' => 'beach', 'image' => 'images/pelabuhan.jpeg'],
                 ['id' => 5, 'name' => 'Pangandaran Beach', 'location' => 'Pangandaran', 'duration' => '1 Day', 'rating' => 4.7, 'category' => 'beach', 'image' => 'images/pangandaran.jpeg'],
                 ['id' => 6, 'name' => 'Karang Potong', 'location' => 'Cianjur', 'duration' => '3 Hours', 'rating' => 4.4, 'category' => 'mountain', 'image' => 'images/karang.jpeg'],
+<<<<<<< HEAD
                 ['id' => 7, 'name' => 'Gunung Salak', 'location' => 'Bogor', 'duration' => '4 Hours', 'rating' => 4.5, 'category' => 'mountain', 'image' => 'images/salak.jpg'],
                 ['id' => 8, 'name' => 'Gunung Ciremai', 'location' => 'Kuningan, Majalengka', 'duration' => '2 Hours', 'rating' => 4.6, 'category' => 'mountain', 'image' => 'images/ciremai.jpg'],
                 ['id' => 9, 'name' => 'Pantai Batu Hiu', 'location' => 'Pangandaran', 'duration' => '3 Hours', 'rating' => 4.4, 'category' => 'beach', 'image' => 'images/batu hiu.jpg'],
@@ -162,6 +166,8 @@ $username = $_SESSION['username'] ?? 'Guest';
                 ['id' => 22, 'name' => 'Sate Maranggi Sari Asih', 'location' => 'Cianjur', 'duration' => '1 Hour', 'rating' => 4.4, 'category' => 'culinary', 'image' => 'images/sate maranggi.jpg'],
                 ['id' => 23, 'name' => 'Mie Kocok Mang Dadeng', 'location' => 'Bandung', 'duration' => '1 Hour', 'rating' => 4.5, 'category' => 'culinary', 'image' => 'images/mie kocok.jpg'],
                 ['id' => 24, 'name' => 'Toge Goreng H. Gebro', 'location' => 'Bogor', 'duration' => '1 Hour', 'rating' => 4.6, 'category' => 'culinary', 'image' => 'images/toge goreng.jpg'],
+=======
+>>>>>>> 0b58ca7fd8d5d0e05d650d5951b3f5d946c0c754
             ];
 
             foreach ($destinations as $dest) {
@@ -201,7 +207,10 @@ $username = $_SESSION['username'] ?? 'Guest';
                         </a>
                     </div>
                 </div>
+<<<<<<< HEAD
                 
+=======
+>>>>>>> 0b58ca7fd8d5d0e05d650d5951b3f5d946c0c754
                 ';
             }
             ?>
